@@ -1,4 +1,4 @@
-const CACHE_NAME = "grocery-calculator-v1";
+const CACHE_NAME = "grocery-calculator-v2";
 
 const FILES_TO_CACHE = [
     "./",
